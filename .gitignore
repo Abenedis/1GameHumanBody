@@ -12,11 +12,8 @@ MemoryCaptures/
 # Addressables
 ServerData/
 
-# Visual Studio / Rider
-.vscode/
+# Visual Studio / Rider (user-specific only)
 .idea/
-*.csproj
-*.sln
 *.suo
 *.user
 *.userprefs
